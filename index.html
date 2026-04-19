@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Todo App</title>
+    <style>
+        body {
+            background-color: #1a1a2e;
+            color: white;
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        input {
+            padding: 8px;
+            border-radius: 5px;
+            border: none;
+            width: 70%;
+        }
+
+        button {
+            padding: 8px 16px;
+            border-radius: 5px;
+            border: none;
+            background-color: #4CAF50;
+            color: white;
+            cursor: pointer;
+            margin-left: 5px;
+        }
+
+        .todo-item {
+            background-color: #16213e;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: grab;
+        }
+
+        .todo-item.hotovo {
+            opacity: 0.5;
+            text-decoration: line-through;
+        }
+
+        .todo-item.dragging {
+            opacity: 0.3;
+        }
+    </style>
+</head>
+<body>
+    <h1>✅ Todo App</h1>
+
+    <input id="vstup" type="text" placeholder="Nová úloha..." />
+    <button id="pridatBtn">Pridať</button>
+
+    <div id="zoznam"></div>
+
+    <script type="module" src="main.ts"></script>
+</body>
+</html>
